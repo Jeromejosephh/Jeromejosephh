@@ -1,15 +1,12 @@
 # Hi, I'm Jerome Joseph 👋
 
-**Software Engineer @ FUJIFILM Business Innovation New Zealand | Backend & AI**
+Software Engineer | Backend & AI | Building Scalable Systems
 
-I build and maintain enterprise applications with C#, .NET and SQL Server at FUJIFILM Business Innovation New Zealand. Outside work, I build backend systems and AI-powered developer tools.
+Software Engineer at FUJIFILM Business Innovation New Zealand, building and maintaining enterprise applications with C#, .NET and SQL Server.
 
----
+I focus on building systems that are reliable, secure, and production-ready - with clean architecture, predictable behavior, and real-world usability.
 
-## 💼 Experience
-
-- **Junior Software Engineer** – FUJIFILM Business Innovation NZ (Sep 2026 – Present)
-- **Technical Analyst** – FUJIFILM Business Innovation NZ (Dec 2025 – Sep 2026): built an AI-assisted internal tool to speed up team workflows
+Outside work, I build backend systems and AI-powered developer tools.
 
 ---
 
@@ -24,23 +21,35 @@ I build and maintain enterprise applications with C#, .NET and SQL Server at FUJ
 
 ## 🧰 Tech Stack
 
-**Languages:** C# · Python · TypeScript · JavaScript · SQL · Java · C++
+Languages:
+C# · Python · JavaScript · TypeScript · Java · C++ · SQL
 
-**Backend:** .NET / ASP.NET Core · FastAPI · Node.js · Express
+Backend & Full-Stack:
+.NET · ASP.NET Core · FastAPI · Node.js · Express · Next.js · React · Prisma
 
-**Frontend:** Next.js · React · Tailwind CSS
+Databases & Cloud:
+SQL Server · PostgreSQL · Redis · DuckDB · Vercel
 
-**Databases:** SQL Server · PostgreSQL · Redis · DuckDB · Prisma · Entity Framework Core
+AI:
+Claude API · RAG · Multi-agent systems
 
-**AI:** Claude API · RAG · Multi-agent systems
+Tools:
+Docker · Git · GitHub · CI/CD
 
-**Tools & Cloud:** Docker · Git · GitHub Actions · Vercel
+---
+
+## Experience
+
+### FUJIFILM Business Innovation New Zealand
+Junior Software Engineer (Sep 2026 - Present)
+Technical Analyst (Dec 2025 - Sep 2026)
 
 ---
 
 ## Projects
 
 ### FluxEngine
+![Status](https://img.shields.io/badge/Status-Redeploying-orange)
 
 **Code:** https://github.com/Jeromejosephh/FluxEngine
 
@@ -53,7 +62,8 @@ Backend workflow automation engine for defining and executing multi-step data pi
 
 Tech: FastAPI, DuckDB, JWT, APScheduler, Next.js
 
-### Routiva
+### Routiva  
+![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
 **Live:** https://routiva.app
 **Code:** https://github.com/Jeromejosephh/routiva
@@ -67,8 +77,7 @@ Full-stack habit tracking platform focused on simplicity, consistency, and analy
 
 Tech: Next.js, TypeScript, Prisma, PostgreSQL, Redis
 
-### Orivis
-
+### Orivis  
 **Code:** https://github.com/Jeromejosephh/orivis
 
 Offline mobile app for image classification using on-device machine learning.
@@ -80,12 +89,9 @@ Offline mobile app for image classification using on-device machine learning.
 
 Tech: Flutter, TensorFlow Lite, MobileNetV3
 
----
-
-## 🎯 Current Focus
-
+🎯 Current Focus
 - Backend engineering & system design
-- AI-powered developer tools (multi-agent code review, in progress)
+- AI-powered developer tools
 - Azure AI certification (AI-200)
 
 ## Connect With Me
