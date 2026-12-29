@@ -49,8 +49,9 @@ Technical Analyst (Dec 2025 - Sep 2026)
 ## Projects
 
 ### FluxEngine
-![Status](https://img.shields.io/badge/Status-Redeploying-orange)
+![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
+**Live:** https://flux-engine.vercel.app
 **Code:** https://github.com/Jeromejosephh/FluxEngine
 
 Backend workflow automation engine for defining and executing multi-step data pipelines via REST APIs.
