@@ -48,6 +48,21 @@ Technical Analyst (Nov 2025 - Sep 2026)
 
 ## Projects
 
+### AI Code Review
+![Status](https://img.shields.io/badge/Status-Live-brightgreen)
+
+**Demo:** https://github.com/Jeromejosephh/ai-code-review/pull/4
+**Code:** https://github.com/Jeromejosephh/ai-code-review
+
+Multi-agent code reviewer that runs on every pull request and posts inline comments on the exact lines.
+
+- Security, performance and style agents running in parallel
+- BM25 retrieval (RAG) over a best-practice knowledge base
+- Inline PR comments + summary report via GitHub Actions
+- AST linting and 20 pytest tests in CI
+
+Tech: Python, Claude API, PyGithub, GitHub Actions, BM25
+
 ### FluxEngine
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
@@ -77,18 +92,6 @@ Full-stack habit tracking platform focused on simplicity, consistency, and analy
 - Production deployment with CI/CD
 
 Tech: Next.js, TypeScript, Prisma, PostgreSQL, Redis
-
-### Orivis  
-**Code:** https://github.com/Jeromejosephh/orivis
-
-Offline mobile app for image classification using on-device machine learning.
-
-- TensorFlow Lite inference (no network required)
-- Camera + gallery input pipelines
-- Local storage with history, filtering, and export
-- Diagnostics tool for preprocessing validation
-
-Tech: Flutter, TensorFlow Lite, MobileNetV3
 
 🎯 Current Focus
 - Backend engineering & system design
