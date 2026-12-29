@@ -42,7 +42,7 @@ Docker · Git · GitHub · CI/CD
 
 ### FUJIFILM Business Innovation New Zealand
 Junior Software Engineer (Sep 2026 - Present)
-Technical Analyst (Dec 2025 - Sep 2026)
+Technical Analyst (Nov 2025 - Sep 2026)
 
 ---
 
