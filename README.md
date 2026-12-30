@@ -84,14 +84,15 @@ Tech: FastAPI, DuckDB, JWT, APScheduler, Next.js
 **Live:** https://routiva.app
 **Code:** https://github.com/Jeromejosephh/routiva
 
-Full-stack habit tracking platform focused on simplicity, consistency, and analytics.
+Free gym tracker that's as quick as typing your workout into Notes.
 
-- Secure authentication (magic link)
-- Streak tracking and analytics
-- Redis caching + PostgreSQL persistence
-- Production deployment with CI/CD
+- Suggests when to add reps or weight
+- Works without signal and saves once back online
+- Weekly leagues with friends or the public
+- Email-code sign-in, or try it without an account
+- 200+ tests, with CI/CD on Vercel
 
-Tech: Next.js, TypeScript, Prisma, PostgreSQL, Redis
+Tech: Next.js, TypeScript, Prisma, PostgreSQL
 
 🎯 Current Focus
 - Backend engineering & system design
