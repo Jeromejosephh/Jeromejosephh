@@ -25,7 +25,7 @@ Languages:
 C# · Python · JavaScript · TypeScript · Java · C++ · SQL
 
 Backend & Full-Stack:
-.NET · ASP.NET Core · FastAPI · Node.js · Express · Next.js · React · Prisma
+.NET · ASP.NET Core · FastAPI · Node.js · Next.js · React · Prisma
 
 Databases & Cloud:
 SQL Server · PostgreSQL · Redis · DuckDB · Vercel
