@@ -66,7 +66,7 @@ Tech: Python, Claude API, PyGithub, GitHub Actions, BM25
 ### FluxEngine
 ![Status](https://img.shields.io/badge/Status-Live-brightgreen)
 
-**Live:** https://flux-engine.vercel.app
+**Live:** https://flux-engine.app
 **Code:** https://github.com/Jeromejosephh/FluxEngine
 
 Backend workflow automation engine for defining and executing multi-step data pipelines via REST APIs.
