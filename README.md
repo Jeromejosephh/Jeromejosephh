@@ -2,7 +2,7 @@
 
 Software Engineer | Backend & AI | Building Scalable Systems
 
-Software Engineer at FUJIFILM Business Innovation New Zealand, building and maintaining enterprise applications with C#, .NET and SQL Server.
+Junior Software Engineer at FUJIFILM Business Innovation New Zealand, building and maintaining enterprise applications with C#, .NET and SQL Server.
 
 I focus on building systems that are reliable, secure, and production-ready - with clean architecture, predictable behavior, and real-world usability.
 
